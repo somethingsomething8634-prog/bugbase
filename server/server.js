@@ -9,7 +9,7 @@ const startServer = async () => {
     try {
         await connectDB();
 
-        server.listen(PORT, () => {
+        server.listen(PORT, "0.0.0.0", () => {
             console.log(`Bugbase server running on port ${PORT}`);
         });
     } catch (error) {
