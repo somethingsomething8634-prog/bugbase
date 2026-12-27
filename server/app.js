@@ -21,6 +21,9 @@ const socketAuthMiddleware = require("./middleware/socketAuthMiddleware");
 const app = express();
 const server = http.createServer(app);
 
+server.keepAliveTimeout = 120 * 1000;
+server.headersTimeout = 120 * 1000;
+
 const io = new Server(server, {
     cors: {
         origin: process.env.CLIENT_URL || "http://localhost:5173",
