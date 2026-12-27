@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { LuBugOff } from "react-icons/lu";
 
 function RecentBugs({ bugs }) {
     const statusStyles = {
@@ -26,7 +27,9 @@ function RecentBugs({ bugs }) {
             </div>
 
             {bugs.length === 0 ? (
-                <div className="flex flex-col items-center rounded-md border border-[#262626] bg-[#101010] px-4 py-6 text-center">
+                <div className="flex min-h-[100px] flex-col items-center justify-center rounded-md border border-[#262626] bg-[#101010] px-4 py-6 text-center">
+                    <LuBugOff className="mb-2.5 h-5 w-5 text-[#707070]" />
+
                     <p className="text-sm font-medium text-[#8A8A8A]">
                         No bugs recorded yet.
                     </p>
