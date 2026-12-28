@@ -311,11 +311,34 @@ app.use(
 );
 
 app.use(express.json());
+
+app.use((req, res, next) => {
+    console.log(req.method, req.url);
+
+    next();
+});
+
 app.use(cookieParser());
 
 app.get("/", (req, res) => {
     res.json({
         message: "Bugbase API is running!",
+        status: "success",
+    });
+});
+
+app.get("/health", (req, res) => {
+    const isDatabaseConnected = mongoose.connection.readyState === 1;
+
+    if (!isDatabaseConnected) {
+        return res.status(503).json({
+            message: "Database connection unavailable",
+            status: "error",
+        });
+    }
+
+    res.status(200).json({
+        message: "Bugbase API is healthy",
         status: "success",
     });
 });
