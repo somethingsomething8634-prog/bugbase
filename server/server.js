@@ -19,3 +19,9 @@ const startServer = async () => {
 };
 
 startServer();
+
+setInterval(() => {
+    const memory = Math.round(process.memoryUsage().rss / 1024 / 1024);
+
+    console.log("Server is alive, memory:", memory, "MB");
+}, 30000);
