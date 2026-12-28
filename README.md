@@ -18,6 +18,12 @@ Bugbase is an integrated application built with the MERN stack for managing proj
 
 ## Screenshots
 
+### Authentication
+
+![Login](screenshots/login.png)
+
+![Register](screenshots/register.png)
+
 ### Dashboard
 
 ![Dashboard](screenshots/dashboard.png)
@@ -42,7 +48,7 @@ Bugbase is an integrated application built with the MERN stack for managing proj
 
 ### Real-Time Collaboration
 
-![Real-Time Collaboration](screenshots/real-time-collaboration-1.png)
+![Real-Time Collaboration](screenshots/real-time-collaboration.png)
 
 ### Stack Trace Analyzer
 
