@@ -311,13 +311,6 @@ app.use(
 );
 
 app.use(express.json());
-
-app.use((req, res, next) => {
-    console.log(req.method, req.url);
-
-    next();
-});
-
 app.use(cookieParser());
 
 app.get("/", (req, res) => {
